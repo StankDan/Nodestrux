@@ -1,0 +1,7 @@
+# Netlify: only https://nodestrux.com may be crawled and indexed.
+# Domain-level 301s (forced with "!") send every request on the Netlify
+# subdomain and on www to the same path on the primary domain.
+https://nodestrux.netlify.app/*   https://nodestrux.com/:splat   301!
+http://nodestrux.netlify.app/*    https://nodestrux.com/:splat   301!
+https://www.nodestrux.com/*       https://nodestrux.com/:splat   301!
+http://www.nodestrux.com/*        https://nodestrux.com/:splat   301!

@@ -1,0 +1,4 @@
+# Apache: serve prerendered folders, fall back to 404 page
+Options -MultiViews
+DirectorySlash On
+ErrorDocument 404 /404.html
